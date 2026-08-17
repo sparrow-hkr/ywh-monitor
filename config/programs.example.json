@@ -1,0 +1,16 @@
+{
+  "programs": [
+    {
+      "name": "example-program",
+      "enabled": false,
+      "automation_allowed": false,
+      "scope": [
+        "*.example.com"
+      ],
+      "out_of_scope": [
+        "internal.example.com",
+        "*.internal.example.com"
+      ]
+    }
+  ]
+}

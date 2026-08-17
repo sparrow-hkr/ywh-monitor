@@ -1,0 +1,20 @@
+# Local configuration / secrets
+config/programs.json
+.env
+.env.*
+
+# Runtime data
+data/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor files
+.DS_Store
+*.swp
+.vscode/
+.idea/
